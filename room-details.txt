@@ -2,7 +2,11 @@ Room Booking System - Room Details
 
 Room Number: 101
 Room Type: Standard
+<<<<<<< HEAD
 Room Price: 1500
+=======
+Room Price: 1200
+>>>>>>> feature/room-price
 Room Status: Available
 
 Room Number: 102
