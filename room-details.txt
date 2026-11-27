@@ -1,0 +1,16 @@
+Room Booking System - Room Details
+
+Room Number: 101
+Room Type: Standard
+Room Price: 1000
+Room Status: Available
+
+Room Number: 102
+Room Type: Deluxe
+Room Price: 1500
+Room Status: Available
+
+Room Number: 103
+Room Type: Luxury
+Room Price: 2500
+Room Status: Available
