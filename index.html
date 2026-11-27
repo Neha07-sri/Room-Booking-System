@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Booking System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Room Booking System</h1>
+        <p>Find and Book Your Perfect Room</p>
+    </header>
+
+    <main>
+        <h2>Available Rooms</h2>
+
+        <div id="rooms">
+            <div class="room">
+                <h3>Standard Room</h3>
+                <p>Price: ₹1000 per day</p>
+                <button onclick="bookRoom('Standard Room')">
+                    Book Now
+                </button>
+            </div>
+
+            <div class="room">
+                <h3>Deluxe Room</h3>
+                <p>Price: ₹1500 per day</p>
+                <button onclick="bookRoom('Deluxe Room')">
+                    Book Now
+                </button>
+            </div>
+
+            <div class="room">
+                <h3>Luxury Room</h3>
+                <p>Price: ₹2500 per day</p>
+                <button onclick="bookRoom('Luxury Room')">
+                    Book Now
+                </button>
+            </div>
+        </div>
+
+        <h2 id="message"></h2>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
