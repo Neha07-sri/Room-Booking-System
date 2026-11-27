@@ -2,7 +2,7 @@ Room Booking System - Room Details
 
 Room Number: 101
 Room Type: Standard
-Room Price: 1000
+Room Price: 1200
 Room Status: Available
 
 Room Number: 102
